@@ -1,0 +1,8 @@
+# ============================
+# Slot Machine CLI - Requirements
+# ============================
+
+# Terminal UI (colored output, tables, animations)
+# Rich library for colorful terminal UI and effects
+
+rich>=14.0.0
